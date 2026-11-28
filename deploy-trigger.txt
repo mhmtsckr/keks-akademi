@@ -1,5 +1,5 @@
 KEKS production release trigger
 
-CI-approved source: 71a8e8c918f98eedac93c57fa9dc842cb8314671
-Approved at (UTC): 2026-11-11T19:33:48Z
+CI-approved source: 64cd10d095b7b942bfaa817763368046c2729bf5
+Approved at (UTC): 2026-11-28T21:48:38Z
 Quality gate: TypeScript PASS | Unit/Coverage PASS | Integration PASS | Build PASS
