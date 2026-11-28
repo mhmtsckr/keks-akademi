@@ -86,6 +86,13 @@ export default function Home() {
       </div>
     </section>
 
+    <section className="homeFeatures" aria-label="AGS Coğrafya Deneme Merkezi">
+      <a href="/ags-cografya" className="homeFeature homeFeatureLarge">
+        <span className="homeFeatureIcon">◎</span>
+        <div><small>AGS · COĞRAFYA</small><h3>Online Deneme Merkezi</h3><p>66 bağımsız deneme, sonuç analizi ve ortak başarı sıralaması. Erişim durumu deneme merkezinde gösterilir.</p><span>Deneme Merkezine Git →</span></div>
+      </a>
+    </section>
+
     <section className="homeCoreSection"><KeksCoreLoop/></section>
 
     <section id="ozellikler" className="homeFeatures">
